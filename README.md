@@ -1,8 +1,12 @@
 # Dual RTX 3090 on Linux
 
+**112.0 total FPS with NVLink vs 95.6 on one GPU (+17.2%)** in Cyberpunk 2077 at 4K HDR10 with ray tracing and LSFG 4.0 at 3×. The layer counted both rendered and interpolated frames.
+
 **Can a second GPU improve a game's rendering rate while generating extra frames?** In one Cyberpunk 2077 benchmark, moving frame generation to a second RTX 3090 over NVLink and presenting on a dedicated Vulkan queue raised the game's average from **32.2 to 37.2 FPS (+15.5%)**. With both GPUs sharing the game's presentation queue in an earlier test, the dual-GPU configuration lost ground.
 
 [Technical article](docs/architecture.md) · [Test protocol](docs/methodology.md) · [Game data](data/cyberpunk.csv) · [Synthetic data](data/synthetic.csv)
+
+![Total FPS including generated frames. December 26, 99.9 vs 96.3. December 27, 95.6 vs 112.0.](figures/output.svg)
 
 ![Rendered FPS in Cyberpunk. Dual GPU lost 3.9 percent on December 26 and gained 15.5 percent on December 27.](figures/cyberpunk.svg)
 
@@ -13,13 +17,17 @@ Cyberpunk 2077 built-in benchmark on Linux, 3840 × 2160, HDR10, ray tracing ena
 | December 27, 2026 | Single GPU · shared | NVLink · dedicated |
 |---|---:|---:|
 | Average FPS reported by the game | 32.2 | **37.2** |
+| Generated FPS only (estimated at full 3×) | 64.4 | **74.4** |
+| Total FPS at full 3× (estimated) | 96.6 | **111.6** |
+| **Total FPS measured by the layer** | **95.6** | **112.0** |
 | Minimum FPS reported by the game | 26.9 | **29.8** |
-| Total FPS reported by the layer | 95.6 | **112.0** |
 | Median of window p99 frame intervals | 46.0 ms | 41.6 ms |
 | Average wait for the previous frame | 26.1 ms | 22.4 ms |
 | Generation interval | 5.6 ms | 10.0 ms |
 
-The game measured 64 seconds. The layer covered roughly 80 seconds including time around the benchmark. Its total includes generated frames. **112 FPS describes layer output.** The game rendered 37.2 FPS on average. No input-to-display latency measurement was taken.
+At full 3×, two interpolated frames accompany each rendered frame. Multiplying the game average by two estimates generated FPS alone. Multiplying it by three estimates total FPS over the same 64 seconds.
+
+The measured total uses a different time window. The layer covered roughly 80 seconds including time around the benchmark. Its total includes generated frames. **112 FPS describes layer output.** The game rendered 37.2 FPS on average. No input-to-display latency measurement was taken.
 
 **Preliminary result.** One run per configuration per day. The faster of the two single-GPU runs reached 33.1 FPS, which puts the dual-GPU gain at 12.4% against that baseline. The game runs alone cannot isolate the effect of queue placement across days.
 

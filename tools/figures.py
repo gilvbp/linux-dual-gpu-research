@@ -1,4 +1,4 @@
-"""Rebuild both charts from the published summaries. Python 3.9+, standard library."""
+"""Rebuild all charts from the published summaries. Python 3.9+, standard library."""
 import csv
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -45,10 +45,15 @@ def chart(name, title, subtitle, rows, labels):
 
 game = read('cyberpunk')
 pairs = []
+output = []
 for date in sorted({r['date'] for r in game}):
     single, dual = sorted((r for r in game if r['date'] == date), key=lambda r: r['gpus'])
     assert (single['gpus'], dual['gpus'], single['queue']) == ('1', '2', 'shared')
     pairs.append((date, [float(r['game_avg_fps']) for r in (single, dual)]))
+    output.append((date, [float(r['layer_total_fps']) for r in (single, dual)]))
+chart('output', 'Cyberpunk 2077   /   Total FPS including generated frames',
+      'Measured by the layer   ·   4K HDR10   ·   RT on   ·   LSFG 4.0 at 3×',
+      output, ['Single GPU, shared', 'NVLink, shared then dedicated'])
 chart('cyberpunk', 'Cyberpunk 2077   /   Rendered FPS',
       '4K HDR10   ·   RT on   ·   LSFG 4.0 at 3×   ·   One run per bar',
       pairs, ['Single GPU, shared', 'NVLink, shared then dedicated'])

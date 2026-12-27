@@ -21,7 +21,7 @@ Each game benchmark lasted 64 seconds. Layer telemetry spans about 76 seconds on
 
 ## Controlled copy workload
 
-The [synthetic CSV](../data/synthetic.csv) reports median real FPS from three alternating runs per configuration on the same revision at 4K HDR10, 3×, flow scale 1.0, without a display frame cap. Each row compares all four combinations of GPU count and queue placement. Load labels describe increasing image-copy work, not GPU utilization percentages. The second chart selects model 4.0. The CSV includes model 3.1 and the single-GPU dedicated control.
+The [synthetic CSV](../data/synthetic.csv) reports median real FPS from three alternating runs per configuration on the same revision at 4K HDR10, 3×, flow scale 1.0, without a display frame cap. Each row compares all four combinations of GPU count and queue placement. Load labels describe increasing image-copy work, not GPU utilization percentages. The synthetic chart selects model 4.0. The CSV includes model 3.1 and the single-GPU dedicated control.
 
 ## Replication priorities
 
