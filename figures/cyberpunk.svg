@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 365" width="900" height="365">
+  <rect width="900" height="365" fill="#101b2b" rx="14" />
+  <text x="32" y="42" fill="#f5f8ff" style="font: 27px sans-serif">Cyberpunk 2077   /   Rendered FPS</text>
+  <text x="32" y="73" fill="#b8c8dc" style="font: 17px sans-serif">4K HDR10   ·   RT on   ·   LSFG 4.0 at 3×   ·   One run per bar</text>
+  <text x="32" y="109" fill="#93b7f6" style="font: 17px sans-serif">Single GPU, shared</text>
+  <text x="312" y="109" fill="#51e5bb" style="font: 17px sans-serif">NVLink, shared then dedicated</text>
+  <text x="32" y="152" fill="#f5f8ff" style="font: 17px sans-serif">2026-12-26</text>
+  <text x="32" y="180" fill="#ffbf70" style="font: 21px sans-serif">-3.9%</text>
+  <rect x="205" y="134" width="493.83" height="19" rx="3" fill="#93b7f6" />
+  <text x="711.8306451612902" y="150" fill="#93b7f6" style="font: 17px sans-serif">33.1</text>
+  <rect x="205" y="162" width="474.44" height="19" rx="3" fill="#51e5bb" />
+  <text x="692.4354838709677" y="178" fill="#51e5bb" style="font: 17px sans-serif">31.8</text>
+  <text x="32" y="262" fill="#f5f8ff" style="font: 17px sans-serif">2026-12-27</text>
+  <text x="32" y="290" fill="#51e5bb" style="font: 21px sans-serif">+15.5%</text>
+  <rect x="205" y="244" width="480.40" height="19" rx="3" fill="#93b7f6" />
+  <text x="698.4032258064516" y="260" fill="#93b7f6" style="font: 17px sans-serif">32.2</text>
+  <rect x="205" y="272" width="555.00" height="19" rx="3" fill="#51e5bb" />
+  <text x="773.0" y="288" fill="#51e5bb" style="font: 17px sans-serif">37.2</text>
+</svg>

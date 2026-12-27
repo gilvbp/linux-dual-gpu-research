@@ -1,0 +1,7 @@
+copy_load,model,single_shared,single_dedicated,dual_shared,dual_dedicated
+none,3.1,173.1,171.9,122.8,119.5
+none,4.0,170.6,170.3,119.0,115.6
+medium,3.1,103.1,98.0,83.7,126.3
+medium,4.0,100.5,94.7,81.6,122.2
+heavy,3.1,35.8,34.8,33.0,40.7
+heavy,4.0,35.7,34.5,32.7,41.2
