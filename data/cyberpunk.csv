@@ -1,0 +1,5 @@
+date,gpus,queue,game_seconds,game_avg_fps,game_min_fps,layer_seconds_approx,layer_total_fps,window_p99_median_ms,previous_wait_ms,generation_ms,send_ms,return_sum_ms
+2026-12-26,1,shared,64,33.1,28.4,76,99.9,42.4,25.3,5.5,,
+2026-12-26,2,shared,64,31.8,28.0,76,96.3,42.2,26.9,8.0,0.67,1.27
+2026-12-27,1,shared,64,32.2,26.9,80,95.6,46.0,26.1,5.6,,
+2026-12-27,2,dedicated,64,37.2,29.8,80,112.0,41.6,22.4,10.0,0.67,1.27
